@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Register for the Technology Conference – AI, Web Development, Cybersecurity, and Data Science sessions." />
+  <title>Tech Conference Registration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Page heading -->
+  <p class="page-title">Tech Conference Registration</p>
+  <p class="page-subtitle">April 15 – 17, 2026 &bull; Virtual &amp; In-Person</p>
+
+  <!-- Registration card -->
+  <div class="card">
+    <h1>Register for the Technology Conference</h1>
+
+    <!-- Registration form – submits to process.php via POST -->
+    <form action="process.php" method="POST" enctype="multipart/form-data" novalidate>
+
+      <!-- Full Name -->
+      <div class="form-group">
+        <label for="full_name">Full Name <span class="required">*</span></label>
+        <input type="text" id="full_name" name="full_name" placeholder="e.g. Donald Trump" />
+      </div>
+
+      <!-- Email Address -->
+      <div class="form-group">
+        <label for="email">Email Address <span class="required">*</span></label>
+        <input type="email" id="email" name="email" placeholder="e.g. donald@gmail.com" />
+      </div>
+
+      <!-- Contact Number -->
+      <div class="form-group">
+        <label for="contact">Contact Number <span class="required">*</span></label>
+        <input type="text" id="contact" name="contact" placeholder="e.g. 0771234567" />
+      </div>
+
+      <!-- Gender (Radio Buttons) -->
+      <div class="form-group">
+        <label>Gender <span class="required">*</span></label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="Male" /> Male</label>
+          <label><input type="radio" name="gender" value="Female" /> Female</label>
+          <label><input type="radio" name="gender" value="Other" /> Other</label>
+        </div>
+      </div>
+
+      <!-- Date of Birth -->
+      <div class="form-group">
+        <label for="dob">Date of Birth <span class="required">*</span></label>
+        <input type="date" id="dob" name="dob" />
+      </div>
+
+      <!-- Session Preference (Dropdown) -->
+      <div class="form-group">
+        <label for="session">Session Preference <span class="required">*</span></label>
+        <select id="session" name="session">
+          <option value="">-- Select a Session --</option>
+          <option value="AI">Artificial Intelligence (AI)</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Cybersecurity">Cybersecurity</option>
+          <option value="Data Science">Data Science</option>
+        </select>
+      </div>
+
+      <!-- File Upload -->
+      <div class="form-group">
+        <label for="file_upload">Upload File (PDF, JPG, or PNG) <span class="required">*</span></label>
+        <input type="file" id="file_upload" name="file_upload" accept=".pdf,.jpg,.jpeg,.png" />
+      </div>
+
+      <!-- Comments -->
+      <div class="form-group">
+        <label for="comments">Comments <span class="required">*</span></label>
+        <textarea id="comments" name="comments" placeholder="Any questions or dietary requirements…"></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn-submit">Submit Registration</button>
+
+    </form>
+  </div>
+
+</body>
+
+</html>
